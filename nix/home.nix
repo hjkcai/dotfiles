@@ -120,7 +120,6 @@ in
 {
   imports = [
     inputs.hunk.homeManagerModules.default
-    ./agent
   ];
 
   home.username = username;
