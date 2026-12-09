@@ -228,9 +228,6 @@ in
   xdg.configFile."leaf/config.toml".source = ./config/leaf.toml;
   xdg.configFile."leaf/nord.toml".source = ./config/leaf-nord.toml;
 
-  xdg.configFile."opencode/cli.json".source = ./config/opencode-cli.json;
-  xdg.configFile."opencode/themes/my-nord.json".source = ./config/opencode-my-nord.json;
-
   # cli-config.json and mcp.json stay real files. Cursor rewrites both.
   home.file.".cursor/hooks.json".source = ./config/cursor/hooks.json;
   home.file.".cursor/hooks/agents-md-context.sh".source = ./config/cursor/hooks/agents-md-context.sh;

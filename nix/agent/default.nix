@@ -24,8 +24,4 @@ in
   home.file = {
     ".cursor/AGENTS.md".source = agentsMd;
   } // linkSkills ".cursor/skills";
-
-  xdg.configFile = {
-    "opencode/AGENTS.md".source = agentsMd;
-  } // linkSkills "opencode/skills";
 }
